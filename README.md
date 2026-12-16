@@ -14,3 +14,11 @@ Works on **SketchUp 2017–2027**.
 - **8 Free SketchUp Plugins ($0+):** [phungtienkts.gumroad.com](https://phungtienkts.gumroad.com/)
 
 Questions or bugs: **phungtien.kts@gmail.com** — Timmy.
+
+---
+
+### Full Specs, Previews & More SketchUp Tools
+- **VN ImageTrace Pro Page (Screenshots & Specs):** [phungtienkts13.github.io/plugins/vn-imagetrace-pro/](https://phungtienkts13.github.io/plugins/vn-imagetrace-pro/)
+- **NEW — VN Surface Pro (7-Day Free Trial):** [phungtienkts13.github.io/plugins/vn-surface-pro](https://phungtienkts13.github.io/plugins/vn-surface-pro/)
+- **8 Free Standalone SketchUp Plugins ($0+):** [phungtienkts13.github.io/free-sketchup-plugins](https://phungtienkts13.github.io/free-sketchup-plugins/)
+- **Complete 17-Plugin Catalog:** [phungtienkts13.github.io](https://phungtienkts13.github.io/)
